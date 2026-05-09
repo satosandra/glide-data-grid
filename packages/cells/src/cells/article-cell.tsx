@@ -13,7 +13,6 @@ const renderer: CustomRenderer<ArticleCell> = {
 
         let data = markdown;
         if (data.includes("\n")) {
-            // new lines are rare and split is relatively expensive compared to the search
             // it pays off to not do the split contantly.
             data = data.split(/\r?\n/)[0];
         }
